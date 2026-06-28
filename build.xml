@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- You can edit this file manually or right-click the project in NetBeans -->
+<project name="PhoneShopAdmin" default="default" basedir=".">
+    <description>Builds, tests, and runs the project PhoneShopAdmin.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
